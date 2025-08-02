@@ -1,0 +1,16 @@
+
+{
+  "name": "ketokid-plan-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend serverless function for the KetoKid Plan app.",
+  "main": "index.js",
+  "scripts": {},
+  "dependencies": {
+    "@google/genai": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "typescript": "^5.5.2"
+  }
+}
